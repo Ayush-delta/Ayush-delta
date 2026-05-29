@@ -49,7 +49,7 @@
 ### 🎨 Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind" />
+  <img src="https://skillicons.dev/icons?i=next,react,tailwind" />
 </p>
 
 ### 🛠️ Tools & Platforms
