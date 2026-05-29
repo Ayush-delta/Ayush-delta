@@ -31,13 +31,13 @@
 ### 🧠 Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,python,cpp,bash" />
+  <img src="https://skillicons.dev/icons?i=js,python,cpp,typescript,bash" />
 </p>
 
 ### ⚙️ Backend & DevOps
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,docker,nginx,appwrite" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,docker,nginx,supabase" />
 </p>
 
 ### 🗄️ Databases
