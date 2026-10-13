@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-* 🔭 Currently working on **DevOps Projects**
+* 🔭 Currently working on **FullStack Projects**
 * 🌱 Learning **Cloud Security & Penetration Testing**
 * 👯 Open to **Open Source Collaboration**
 * 💡 Interested in **Cybersecurity + Scalable Systems**
