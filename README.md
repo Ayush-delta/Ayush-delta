@@ -95,3 +95,7 @@
 ---
 
 ⭐️ From [Ayush Ratna](https://github.com/ayush-delta)
+
+<p align="center">
+  <img src="./runner.svg" width="100%" alt="Pixel robot jumping over blocks" />
+</p>
