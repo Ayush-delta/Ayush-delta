@@ -63,7 +63,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ayush-delta&show_icons=true&theme=tokyonight" alt="GitHub stats" />
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile/top-langs.svg" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayush-delta&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 
 ---
